@@ -1,4 +1,4 @@
-# SentinelScan
+# Scanner XSS
 
 A modular, context-aware web vulnerability scanner built in Python for Application Security testing and DAST automation.
 
